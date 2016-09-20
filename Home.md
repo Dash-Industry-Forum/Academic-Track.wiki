@@ -2,7 +2,7 @@
 
 The MPEG-DASH standard has raised a huge momentum within both industry and academia. The DASH-IF provides – among others – interoperability guidelines and test vectors and closes the gap enabling interoperable deployments. In recent years we have seen a tremendous amount of research papers addressing various issues in and around DASH and, thus, the DASH-IF establishes an academic track to:
  
-* identify [research communities] working in the area of DASH
+* identify [research communities](communities) working in the area of DASH
 * create awareness of [DASH-IF material] and promote it within the academic community, and
 * solicit research within and [collect results] from the academic community
 

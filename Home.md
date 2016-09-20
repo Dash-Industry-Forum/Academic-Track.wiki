@@ -8,4 +8,4 @@ The MPEG-DASH standard has raised a huge momentum within both industry and acade
 
 For academics who want to join the DASH-IF Academic Track please subscribe to the public email reflector dashifat@lists.aau.at via [https://lists.aau.at/mailman/listinfo/dashifat](https://lists.aau.at/mailman/listinfo/dashifat).
 
-A list of DASH-IF related Academic Events is provided in our [Academic Calendar](https://calendar.google.com/calendar/embed?title=Academic%20Events&amp;mode=MONTH&amp;height=600&amp;wkst=2&amp;hl=en&amp;bgcolor=%23FFFFFF&amp;ctz=America%2FLos_Angeles).
+A list of DASH-IF related Academic Events is provided in our [Academic Calendar](https://calendar.google.com/calendar/embed?title=Academic%20Events&amp;mode=AGENDA&amp;height=600&amp;wkst=2&amp;hl=en&amp;bgcolor=%23FFFFFF&amp;ctz=America%2FLos_Angeles).

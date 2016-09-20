@@ -1,1 +1,1 @@
-`<iframe src="https://calendar.google.com/calendar/embed?title=DASH-IF%20Academic%20Events&amp;mode=AGENDA&amp;height=600&amp;wkst=2&amp;bgcolor=%23FFFFFF&amp;ctz=America%2FLos_Angeles" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>`
+<iframe src="https://calendar.google.com/calendar/embed?title=DASH-IF%20Academic%20Events&amp;mode=AGENDA&amp;height=600&amp;wkst=2&amp;bgcolor=%23FFFFFF&amp;ctz=America%2FLos_Angeles" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>

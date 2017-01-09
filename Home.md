@@ -10,5 +10,5 @@ For academics who want to join the DASH-IF Academic Track please subscribe to th
 
 A list of DASH-IF related Academic Events is provided in our [Academic Calendar](https://calendar.google.com/calendar/embed?title=Academic%20Events&amp;mode=AGENDA&amp;height=600&amp;wkst=2&amp;hl=en&amp;bgcolor=%23FFFFFF&amp;ctz=America%2FLos_Angeles).
 
-* Excellence in DASH Award [http://mmsys17.iis.sinica.edu.tw/](ACM MMSys 2017): [Web](http://dashif.org/excellence-in-dash-award-acm-mmsys-2017/)
-* [challenge](DASH-IF Grand Challenge) at [http://www.icme2017.org/](IEEE ICME 2017)
+* Excellence in DASH Award [ACM MMSys 2017](http://mmsys17.iis.sinica.edu.tw/): [http://dashif.org/excellence-in-dash-award-acm-mmsys-2017/](Web)
+* [DASH-IF Grand Challenge](challenge) at [IEEE ICME 2017](http://www.icme2017.org/)

@@ -13,4 +13,4 @@ A list of DASH-IF related Academic Events is provided in our [Academic Calendar]
 **Special events featured by DASH-IF:**
 
 * Excellence in DASH Award [ACM MMSys 2017](http://mmsys17.iis.sinica.edu.tw/): [Web](http://dashif.org/excellence-in-dash-award-acm-mmsys-2017/)
-* [DASH-IF Grand Challenge](challenge) at [IEEE ICME 2017](http://www.icme2017.org/)
+* [DASH-IF Grand Challenge](DASH IF Grand Challenge at IEEE ICME 2017) at [IEEE ICME 2017](http://www.icme2017.org/)

@@ -23,17 +23,17 @@ A special focus of 2017’s grand challenge will be related to virtual reality a
 
 **Evaluation Criteria**
 
-1. Evaluation of Streaming Performance
+_Evaluation of Streaming Performance_
 
 Each proposal shall be evaluated according to a predefined and well-established evaluation setup as documented in the current literature. This could be done using network emulation (based on synthetic or real-world network traces) or in real-world environments. The evaluation can be done within the lab and/or crowdsourcing using objective and subjective metrics.
 
 The streaming performance shall be evaluated using the following metrics: initial/start-up delay, buffer underruns also known as stalls, quality switches, media throughput, network utilization, network costs, and objective (e.g., PSNR, SSIM, …) and subjective (MOS) quality scores.
 
-2. Evaluation Methodology
+_Evaluation Methodology_
 
 Proposals for new evaluation methodologies to evaluate the streaming performance should contain a detailed description including dataset and source code of the methodology. This could include any new objective and subjective evaluation method in the broad area of adaptive media streaming over HTTP.
 
-3. Disruptive Technology
+_Disruptive Technology_
 
 Proposals for new, disruptive ways of video streaming are welcome along with proposals for content preparation, streaming, consumption, and evaluation methodologies. Such content should be made freely available for research and standardization purposes.
 Deadline of Submission: April 3, 2017 (same as the workshops)

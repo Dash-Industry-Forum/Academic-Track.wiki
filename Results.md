@@ -2,6 +2,11 @@ This page contains a list of publications related to MPEG-DASH and collected by 
 
 # 2017
 
+Featured: Winners of Excellence in DASH Award at ACM MMSys 2017: TBD
+Featured: Winners of DASH-IF Grand Challenge at IEEE ICME 2017: TBD
+
+***
+
 1. ...
 1. ...
 

@@ -19,9 +19,9 @@ Featured: Winners of DASH-IF Grand Challenge at IEEE ICME 2017: TBD
 
 **Featured: Winners of Excellence in DASH Award at ACM MMSys 2016**
 
-1. Andrzej Beben, Piotr Wiśniewski, Jordi Mongay Batalla, Piotr Krawiec, ABMA+: lightweight and efficient algorithm for HTTP adaptive streaming, Proc. of ACM MMSys 2016, Klagenfurt, Austria, May 2016.
-1. Jan Willem Martin Kleinrouweler, Sergio Cabrero, Pablo Cesar, Delivering Stable High-Quality Video: An SDN Architecture with DASH Assisting Network Elements, Proc. of ACM MMSys 2016, Klagenfurt, Austria, May 2016.
-1. Cong Wang, Amr Rizk, Michael Zink, SQUAD: A Spectrum-based Quality Adaptation for Dynamic Adaptive Streaming over HTTP, Proc. of ACM MMSys 2016, Klagenfurt, Austria, May 2016.
+* Andrzej Beben, Piotr Wiśniewski, Jordi Mongay Batalla, Piotr Krawiec, ABMA+: lightweight and efficient algorithm for HTTP adaptive streaming, Proc. of ACM MMSys 2016, Klagenfurt, Austria, May 2016.
+* Jan Willem Martin Kleinrouweler, Sergio Cabrero, Pablo Cesar, Delivering Stable High-Quality Video: An SDN Architecture with DASH Assisting Network Elements, Proc. of ACM MMSys 2016, Klagenfurt, Austria, May 2016.
+* Cong Wang, Amr Rizk, Michael Zink, SQUAD: A Spectrum-based Quality Adaptation for Dynamic Adaptive Streaming over HTTP, Proc. of ACM MMSys 2016, Klagenfurt, Austria, May 2016.
 
 ***
 

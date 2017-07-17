@@ -14,8 +14,10 @@ This page contains a list of publications related to MPEG-DASH and collected by 
 
 ***
 
-1. ...
-1. ...
+1. Anatoliy Zabrovskiy, Evgeny Kuzmin, Evgeny Petrov, Christian Timmerer, Christopher Mueller, AdViSE: Adaptive Video Streaming Evaluation Framework for the Automated Testing of Media Players, In Proceedings of the 8th ACM on Multimedia Systems Conference (MMSys'17) (Kuan-Ta Chen, ed.), ACM, New York, NY, USA, pp. 4, 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/Demo_Paper_Camera_Ready.pdf)]
+1. Raimund Schatz, Andreas Sackl, Christian Timmerer, Bruno Gardlo, Towards Subjective Quality of Experience Assessment for Omnidirectional Video Streaming, In 2017 Ninth International Conference on Quality of Multimedia Experience (QoMEX) (Alexander Raake, ed.), IEEE, New York, USA, pp. 6, 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/QoMEX_2017_paper_44.pdf)]
+1. Benjamin Rainer, Stefan Petscharnig, Christian Timmerer, Hermann Hellwagner, Statistically Indifferent Quality Variation: An Approach for Reducing Multimedia Distribution Cost for Adaptive Video Streaming Services, In Transactions on Multimedia, IEEE, vol. 19, New York, USA, pp. 13, 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/FINAL%20VERSION%20SINGLE%20COLUMN.pdf)]
+1. ... please add here
 
 # 2016
 

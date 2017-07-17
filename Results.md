@@ -6,7 +6,7 @@ This page contains a list of publications related to MPEG-DASH and collected by 
 
 1. Ahmed H. Zahran, Jason J. Quinlan, K. K. Ramakrishnan, and Cormac J. Sreenan. 2017. SAP: Stall-Aware Pacing for Improved DASH Video Experience in Cellular Networks. In Proceedings of the 8th ACM on Multimedia Systems Conference (MMSys'17). Taiwan, Taipei, June 2017.
 1. Jan Willem Kleinrouweler, Britta Meixner, and Pablo Cesar. 2017. Improving Video Quality in Crowded Networks Using a DANE. In Proceedings of the 27th Workshop on Network and Operating Systems Support for Digital Audio and Video (NOSSDAV'17). Taiwan, Taipei, June 2017. 
-1. Mario Graf, Christian Timmerer, and Christopher Mueller. 2017. Towards Bandwidth Efficient Adaptive Streaming of Omnidirectional Video over HTTP: Design, Implementation, and Evaluation. In Proceedings of the 8th ACM on Multimedia Systems Conference (MMSys'17). Taiwan, Taipei, June 2017.
+1. Mario Graf, Christian Timmerer, and Christopher Mueller. 2017. Towards Bandwidth Efficient Adaptive Streaming of Omnidirectional Video over HTTP: Design, Implementation, and Evaluation. In Proceedings of the 8th ACM on Multimedia Systems Conference (MMSys'17). Taiwan, Taipei, June 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/Special_Session_Camera_Ready.pdf)]
 
 **Featured: Winners of DASH-IF Grand Challenge at IEEE ICME 2017**
 1. "A Hybrid P2P/Multi-Source Quality-Adaptive Live-Streaming Solution for high end-user's QoE" by Joachim Bruneau-Queyreix, Mathias Lacaud, Daniel Negru

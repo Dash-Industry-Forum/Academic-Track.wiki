@@ -14,7 +14,7 @@ The MPEG DASH standard provides an interoperable representation format but delib
 
 The aim of this grand challenge is to solicit contributions addressing end-to-end delivery aspects that will help improve the QoE while optimally using the network resources at an acceptable cost. Such aspects include, but are not limited to, content preparation for adaptive streaming, delivery in the Internet and streaming client implementations.
 
-A special focus of 2018’s grand challenge will be related to virtual reality applications and services including 360 degree videos.
+A special focus of 2018’s grand challenge will be related to immersive media applications and services including omnidirectional/360-degree videos.
 
 **Dataset/APIs/Library URL**
 

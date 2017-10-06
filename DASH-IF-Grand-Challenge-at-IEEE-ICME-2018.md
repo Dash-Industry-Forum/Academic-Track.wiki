@@ -45,7 +45,7 @@ Submissions of DASH implementations or evaluation methodologies should provide a
 
 **Additional Information**
 
-A winner in each category will be selected by a judging committee. A financial price for the winner is envisaged!
+A winner and runner-up will be selected by a judging committee from the DASH-IF. The winner will be awarded €750 and the runner-up €250.
 
 **Questions and Requests**
 

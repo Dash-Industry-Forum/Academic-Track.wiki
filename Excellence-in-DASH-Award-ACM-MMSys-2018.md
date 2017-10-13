@@ -7,7 +7,7 @@ In conjunction with [ACM MMSys 2018](http://mmsys2018.org/), being held in Amste
 This award offers a financial prize for those papers which best meet the following requirements:
 
 * Paper must substantially address MPEG-DASH as the presentation format
-* Paper must be selected for presentation at ACM MMSys 2018 (incl. co-located workshops, special sessions, etc.)
+* Paper must be selected for presentation in the main conference, special sessions, or co-located workshops at ACM MMSys 2018
 * Preference given to practical enhancements and developments which can sustain future commercial usefulness of DASH.
 * DASH format used should conform to the DASH-IF Interoperability Points as defined by [http://dashif.org/guidelines/](http://dashif.org/guidelines/)
 

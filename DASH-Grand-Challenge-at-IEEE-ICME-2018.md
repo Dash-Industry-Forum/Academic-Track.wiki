@@ -10,9 +10,9 @@ Ali C. Begen (ali.begen@networked.media)
 
 **Challenge Description**
 
-Real-time entertainment services such as streaming video and audio are currently accounting for more than 70% of the Internet traffic during peak hours. Interestingly, these services are all delivered over-the-top (OTT) of the existing networking infrastructure using the Hypertext Transfer Protocol (HTTP). The MPEG Dynamic Adaptive Streaming over HTTP (DASH) standard enables smooth multimedia streaming towards heterogeneous devices.
+Real-time entertainment services such as streaming video and audio are currently accounting for more than 70% of the Internet traffic during peak hours. Interestingly, these services are all delivered over-the-top (OTT) of the existing networking infrastructure using HTTP. The MPEG Dynamic Adaptive Streaming over HTTP (DASH) standard enables smooth multimedia streaming towards heterogeneous devices.
 
-The MPEG DASH standard provides an interoperable representation format but deliberately does not define the adaptation behavior for the client implementations, which is left open for research and industry competition. In a typical deployment, the encoding itself is optimized for the respective delivery channels but - as the content is delivered over the top without any guarantees - various issues during the streaming (e.g., high startup delay, stalls/re-buffering, high switching frequency, inefficient network utilization, unfairness to competing network traffic, etc.) may limit the Quality of Experience (QoE) as perceived by the viewers.
+The MPEG DASH standard provides an interoperable representation format but deliberately does not define the adaptation behavior for the client implementations, which is left open for research and industry competition. In a typical deployment, the encoding itself is optimized for the respective delivery channels but - as the content is delivered over the top without any guarantees - various issues during the streaming (e.g., high startup delay, stalls/re-buffering, high switching frequency, inefficient network utilization, unfairness to competing network traffic, etc.) may limit the quality of experience (QoE) as perceived by the viewers.
 
 The aim of this grand challenge is to solicit contributions addressing end-to-end delivery aspects that will help improve the QoE while optimally using the network resources at an acceptable cost. Such aspects include, but are not limited to, content preparation for adaptive streaming, delivery in the Internet and streaming client implementations.
 
@@ -47,8 +47,8 @@ Submissions of DASH implementations or evaluation methodologies should provide a
 
 **Additional Information**
 
-A winner and runner-up will be selected by a judging committee from the DASH-IF. The winner will be awarded €750 and the runner-up €250.
+A winner and runner-up will be selected by a judging committee from the DASH-IF. The winner will be awarded €750 and the runner-up will be awarded €250.
 
 **Questions and Requests**
 
-If you have any questions or requests, or need further clarifications, please contact the organizers.
+If you have any questions or requests, or need further clarifications, please the organizers.

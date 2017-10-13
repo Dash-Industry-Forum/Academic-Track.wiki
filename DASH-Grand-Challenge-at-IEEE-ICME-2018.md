@@ -6,7 +6,7 @@
 Christian Timmerer, Chair of DASH-IF Academic Track (christian.timmerer@itec.aau.at)
 Ali C. Begen (ali.begen@networked.media)
 
-**Challenge Title**: DASH-IF Grand Challenge: Dynamic Adaptive Streaming over HTTP
+**Challenge Title**: Grand Challenge on DASH
 
 **Challenge Description**
 

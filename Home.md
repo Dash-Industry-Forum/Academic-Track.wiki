@@ -19,3 +19,4 @@ A list of DASH-IF related Academic Events is provided in our [Academic Calendar]
 
 * Excellence in DASH Award [ACM MMSys 2017](http://mmsys17.iis.sinica.edu.tw/): [Web](http://dashif.org/excellence-in-dash-award-acm-mmsys-2017/), [Press Release](https://multimediacommunication.blogspot.co.at/2017/06/dash-if-awarded-excellence-in-dash.html)
 * [DASH-IF Grand Challenge](DASH IF Grand Challenge at IEEE ICME 2017) at [IEEE ICME 2017](http://www.icme2017.org/), [Press Release](https://multimediacommunication.blogspot.co.at/2017/07/dash-if-awarded-grand-challenge-on.html)
+* 1st Excellence in DASH Award [ACM MMSys 2016](https://mmsys2016.itec.aau.at/): [Web](http://dashif.org/excellence-in-dash-award-acm-mmsys-2016), [Press Release](https://mmsys2016.itec.aau.at/acm-multimedia-systems-2016-nossdav-movid-and-mmve/)

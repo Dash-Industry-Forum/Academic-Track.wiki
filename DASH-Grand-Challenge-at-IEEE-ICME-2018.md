@@ -37,11 +37,14 @@ _Disruptive Technology_
 
 Proposals for new, disruptive ways of video streaming are welcome along with proposals for content preparation, streaming, consumption, and evaluation methodologies. Such content should be made freely available for research and standardization purposes.
 
-Deadline of Submission: to be announced (same as the workshops)
+Deadline of Submission:
+* Submission deadline: March 1, 2018
+* Acceptance notification: March 31, 2018
+* Camera Ready Paper submission deadline: April 13, 2018
 
 **Submission Guidelines**
 
-Submissions of DASH implementations or evaluation methodologies should provide a detailed technical description in the form of a short paper as well as material to validate the performance of the submission (e.g., dataset and binary executable to reconstruct and measure performance). Submissions for additional content should be made along with either a streaming algorithm or an evaluation methodology. The paper could be included as part of the ICME proceedings and published on IEEEXplore if accepted after peer review.
+Submissions of DASH implementations or evaluation methodologies should provide a detailed technical description in the form of a short paper as well as material to validate the performance of the submission (e.g., dataset and binary executable to reconstruct and measure performance). Submissions for additional content should be made along with either a streaming algorithm or an evaluation methodology. Accepted papers will be included as part of the ICME proceedings and published on IEEEXplore if accepted after peer review.
 
 **Additional Information**
 

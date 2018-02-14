@@ -46,6 +46,8 @@ Deadline of Submission:
 
 Submissions of DASH implementations or evaluation methodologies should provide a detailed technical description in the form of a short paper as well as material to validate the performance of the submission (e.g., dataset and binary executable to reconstruct and measure performance). Submissions for additional content should be made along with either a streaming algorithm or an evaluation methodology. Accepted papers will be included as part of the ICME proceedings and published on IEEEXplore if accepted after peer review.
 
+Submission site: [https://cmt3.research.microsoft.com/ICME2018W](https://cmt3.research.microsoft.com/ICME2018W)
+
 **Additional Information**
 
 A winner and runner-up will be selected by a judging committee from the DASH-IF. The winner will be awarded €750 and the runner-up will be awarded €250.

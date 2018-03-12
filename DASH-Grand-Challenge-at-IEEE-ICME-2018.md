@@ -38,7 +38,7 @@ _Disruptive Technology_
 Proposals for new, disruptive ways of video streaming are welcome along with proposals for content preparation, streaming, consumption, and evaluation methodologies. Such content should be made freely available for research and standardization purposes.
 
 Deadline of Submission:
-* Submission deadline: March 19, 2018
+* Submission deadline: March 26, 2018 (extended)
 * Acceptance notification: April 23, 2018
 * Camera Ready Paper submission deadline: May 11, 2018
 

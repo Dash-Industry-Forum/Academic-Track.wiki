@@ -1,5 +1,13 @@
 This page contains a list of publications related to MPEG-DASH and collected by the members at large without claiming to be exhaustive. Everyone is free to contribute, simply add your publication including a link to the PDF.
 
+# 2018
+
+**Featured: Winners of Excellence in DASH Award at ACM MMSys 2018**
+
+1. a
+1. b
+1. c
+
 # 2017
 
 **Featured: Winners of Excellence in DASH Award at ACM MMSys 2017**

@@ -12,9 +12,9 @@ This page contains a list of publications related to MPEG-DASH and collected by 
 
 **Featured: Winners of Excellence in DASH Award at ACM MMSys 2017**
 
-1. Ahmed H. Zahran, Jason J. Quinlan, K. K. Ramakrishnan, and Cormac J. Sreenan. 2017. SAP: Stall-Aware Pacing for Improved DASH Video Experience in Cellular Networks. In Proceedings of the 8th ACM on Multimedia Systems Conference (MMSys'17). Taiwan, Taipei, June 2017.
+1. Ahmed H. Zahran, Jason J. Quinlan, K. K. Ramakrishnan, and Cormac J. Sreenan. 2017. SAP: Stall-Aware Pacing for Improved DASH Video Experience in Cellular Networks. In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'17). Taiwan, Taipei, June 2017.
 1. Jan Willem Kleinrouweler, Britta Meixner, and Pablo Cesar. 2017. Improving Video Quality in Crowded Networks Using a DANE. In Proceedings of the 27th Workshop on Network and Operating Systems Support for Digital Audio and Video (NOSSDAV'17). Taiwan, Taipei, June 2017. 
-1. Mario Graf, Christian Timmerer, and Christopher Mueller. 2017. Towards Bandwidth Efficient Adaptive Streaming of Omnidirectional Video over HTTP: Design, Implementation, and Evaluation. In Proceedings of the 8th ACM on Multimedia Systems Conference (MMSys'17). Taiwan, Taipei, June 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/Special_Session_Camera_Ready.pdf)]
+1. Mario Graf, Christian Timmerer, and Christopher Mueller. 2017. Towards Bandwidth Efficient Adaptive Streaming of Omnidirectional Video over HTTP: Design, Implementation, and Evaluation. In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'17). Taiwan, Taipei, June 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/Special_Session_Camera_Ready.pdf)]
 
 **Featured: Winners of DASH-IF Grand Challenge at IEEE ICME 2017**
 1. "A Hybrid P2P/Multi-Source Quality-Adaptive Live-Streaming Solution for high end-user's QoE" by Joachim Bruneau-Queyreix, Mathias Lacaud, Daniel Negru
@@ -22,7 +22,7 @@ This page contains a list of publications related to MPEG-DASH and collected by 
 
 ***
 
-1. Anatoliy Zabrovskiy, Evgeny Kuzmin, Evgeny Petrov, Christian Timmerer, Christopher Mueller, AdViSE: Adaptive Video Streaming Evaluation Framework for the Automated Testing of Media Players, In Proceedings of the 8th ACM on Multimedia Systems Conference (MMSys'17) (Kuan-Ta Chen, ed.), ACM, New York, NY, USA, pp. 4, 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/Demo_Paper_Camera_Ready.pdf)]
+1. Anatoliy Zabrovskiy, Evgeny Kuzmin, Evgeny Petrov, Christian Timmerer, Christopher Mueller, AdViSE: Adaptive Video Streaming Evaluation Framework for the Automated Testing of Media Players, In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'17) (Kuan-Ta Chen, ed.), ACM, New York, NY, USA, pp. 4, 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/Demo_Paper_Camera_Ready.pdf)]
 1. Raimund Schatz, Andreas Sackl, Christian Timmerer, Bruno Gardlo, Towards Subjective Quality of Experience Assessment for Omnidirectional Video Streaming, In 2017 Ninth International Conference on Quality of Multimedia Experience (QoMEX) (Alexander Raake, ed.), IEEE, New York, USA, pp. 6, 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/QoMEX_2017_paper_44.pdf)]
 1. Benjamin Rainer, Stefan Petscharnig, Christian Timmerer, Hermann Hellwagner, Statistically Indifferent Quality Variation: An Approach for Reducing Multimedia Distribution Cost for Adaptive Video Streaming Services, In Transactions on Multimedia, IEEE, vol. 19, New York, USA, pp. 13, 2017. [[pdf](http://www-itec.uni-klu.ac.at/bib/files/FINAL%20VERSION%20SINGLE%20COLUMN.pdf)]
 1. ... please add here

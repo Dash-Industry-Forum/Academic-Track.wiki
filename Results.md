@@ -4,9 +4,9 @@ This page contains a list of publications related to MPEG-DASH and collected by 
 
 **Featured: Winners of Excellence in DASH Award at ACM MMSys 2018**
 
-1. a
-1. b
-1. c
+1. Kevin Spiteri, Ramesh Sitaraman, Daniel Sparacio. From Theory to Practice: Improving Bitrate Adaptation in the DASH Reference Player and Abdelhak Bentaleb, Ali C. Begen, Roger Zimmermann, Saad Harous. Want to Play DASH? GTA: A Game Theoretic Approach for Adaptive Streaming over HTTP
+1. Savino Dambra, Giuseppe Samela, Lucile Sassatelli, Romaric Pighetti, Ramon Aparicio Pardo, Anne-Marie Pinna-Déry. Film Editing: New Levers to Improve VR Streaming
+1. S. Silva, J. Bruneau-Queyreix, M. Lacaud, D. Négru, L. Réveillère, MUSLIN: Achieving High, Fairly Shared QoE Through Multi-Source Live Streaming
 
 # 2017
 

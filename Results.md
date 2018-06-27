@@ -4,9 +4,9 @@ This page contains a list of publications related to MPEG-DASH and collected by 
 
 **Featured: Winners of Excellence in DASH Award at ACM MMSys 2018**
 
-1. Kevin Spiteri, Ramesh Sitaraman, Daniel Sparacio. **From Theory to Practice: Improving Bitrate Adaptation in the DASH Reference Player**. In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'18). Amsterdam, The Netherlands, June 2018 and Abdelhak Bentaleb, Ali C. Begen, Roger Zimmermann, Saad Harous. **Want to Play DASH? GTA: A Game Theoretic Approach for Adaptive Streaming over HTTP**. In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'18). Amsterdam, The Netherlands, June 2018
-1. Savino Dambra, Giuseppe Samela, Lucile Sassatelli, Romaric Pighetti, Ramon Aparicio Pardo, Anne-Marie Pinna-Déry. **Film Editing: New Levers to Improve VR Streaming**. In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'18). Amsterdam, The Netherlands, June 2018
-1. S. Silva, J. Bruneau-Queyreix, M. Lacaud, D. Négru, L. Réveillère, **MUSLIN: Achieving High, Fairly Shared QoE Through Multi-Source Live Streaming**. In Proceedings of the 23rd Packet Video Workshop (PV'18). Amsterdam, The Netherlands, June 2018
+1. Kevin Spiteri, Ramesh Sitaraman, Daniel Sparacio. **From Theory to Practice: Improving Bitrate Adaptation in the DASH Reference Player**. In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'18). Amsterdam, The Netherlands, June 2018 [[pdf](https://doi.org/10.1145/3204949.3204953)] and Abdelhak Bentaleb, Ali C. Begen, Roger Zimmermann, Saad Harous. **Want to Play DASH? GTA: A Game Theoretic Approach for Adaptive Streaming over HTTP**. In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'18). Amsterdam, The Netherlands, June 2018 [[pdf](https://doi.org/10.1145/3204949.3204961)]
+1. Savino Dambra, Giuseppe Samela, Lucile Sassatelli, Romaric Pighetti, Ramon Aparicio Pardo, Anne-Marie Pinna-Déry. **Film Editing: New Levers to Improve VR Streaming**. In Proceedings of the 8th ACM Multimedia Systems Conference (MMSys'18). Amsterdam, The Netherlands, June 2018 [[pdf](https://doi.org/10.1145/3204949.3204962)]
+1. Simon Da Silva, Joachim Bruneau-Queyreix, Mathias Lacaud, Daniel Négru, Laurent Réveillère, **MUSLIN: Achieving High, Fairly Shared QoE Through Multi-Source Live Streaming**. In Proceedings of the 23rd Packet Video Workshop (PV'18). Amsterdam, The Netherlands, June 2018 [[pdf](https://doi.org/10.1145/3210424.3210432)]
 
 # 2017
 

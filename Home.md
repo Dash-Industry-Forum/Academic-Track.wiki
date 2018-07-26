@@ -12,7 +12,7 @@ A list of DASH-IF related Academic Events is provided in our [Academic Calendar]
 
 **Special events featured by DASH-IF:**
 
-* Excellence in DASH Award [ACM MMSys 2018](http://mmsys2018.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Award-ACM-MMSys-2018), [Press Release] (https://multimediacommunication.blogspot.com/2018/06/dash-if-awarded-excellence-in-dash.html)(https://multimediacommunication.blogspot.com/2018/06/dash-if-awarded-excellence-in-dash.html)
+* Excellence in DASH Award [ACM MMSys 2018](http://mmsys2018.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Award-ACM-MMSys-2018), [Press Release](https://multimediacommunication.blogspot.com/2018/06/dash-if-awarded-excellence-in-dash.html)
 * DASH Grand Challenge at [IEEE ICME 2018](http://www.icme2018.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/DASH-Grand-Challenge-at-IEEE-ICME-2018), [Press Release](https://multimediacommunication.blogspot.com/2018/07/dash-if-awarded-grand-challenge-on.html)
 
 **Past events:**

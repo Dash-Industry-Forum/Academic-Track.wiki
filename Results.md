@@ -9,8 +9,8 @@ This page contains a list of publications related to MPEG-DASH and collected by 
 1. Simon Da Silva, Joachim Bruneau-Queyreix, Mathias Lacaud, Daniel Négru, Laurent Réveillère, **MUSLIN: Achieving High, Fairly Shared QoE Through Multi-Source Live Streaming**. In Proceedings of the 23rd Packet Video Workshop (PV'18). Amsterdam, The Netherlands, June 2018 [[pdf](https://doi.org/10.1145/3210424.3210432)]
 
 **Featured: Winners of DASH-IF Grand Challenge at IEEE ICME 2018**
-1. TBD
-1. TBD
+1. "Game Theory Based Bitrate Adaptation for dash.js Reference Player" by Abdelhak Bentaleb, Ali Begen, Roger Zimmermann
+1. "Tile-based QoE-driven HTTP/2 Streaming System for 360 Video" by Zhimin Xu, Yixuan Ban, Kai Zhang, Lan Xie, Xinggong Zhang, Zongming Guo, Shengbin Meng, Yue Wang
 
 # 2017
 

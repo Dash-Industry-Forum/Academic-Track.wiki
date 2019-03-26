@@ -35,7 +35,7 @@ The winner is chosen by a DASH Industry Forum appointed committee. All dissertat
 
 ## How to enter:
 
-The member student’s advisor or the scholar most familiar with the student's research must send the nomination. Nominations must be sent via email to Christian Timmerer ([mailto:christian.timmerer AT itec.uni-klu.ac.at]) with the title "Dissertation Award Nomination" in the subject line. The deadline for the submission is June 1st, 2019.
+The member student’s advisor or the scholar most familiar with the student's research must send the nomination. Nominations must be sent via email to [mailto:christian.timmerer AT itec.uni-klu.ac.at](Christian Timmerer) with the title "Dissertation Award Nomination" in the subject line. The deadline for the submission is June 1st, 2019.
 
 The nomination letter should be written in English and it should include the following information: 
 

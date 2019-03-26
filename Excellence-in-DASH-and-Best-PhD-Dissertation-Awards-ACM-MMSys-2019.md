@@ -31,7 +31,7 @@ DASH Industry Forum calls for nominations for the "Best PhD Dissertation Award o
 
 ## Terms:
 
-The winner is chosen by a DASH Industry Forum appointed committee. All dissertations that have been successfully defended during the three calendar years prior to the award deadline are eligible for consideration. Dissertations must be written in English.
+The winner is chosen by a DASH Industry Forum appointed committee. All dissertations that have been successfully defended during the three calendar years prior to the nomination deadline are eligible for consideration. Dissertations must be written in English.
 
 ## How to enter:
 

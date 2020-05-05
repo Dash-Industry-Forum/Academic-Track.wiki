@@ -12,10 +12,11 @@ A list of DASH-IF related Academic Events is provided in our [Academic Calendar]
 
 **Special events featured by DASH-IF:**
 
-* Excellence in DASH Award [ACM MMSys 2019](http://mmsys2019.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-and-Best-PhD-Dissertation-Awards-@-ACM-MMSys-2019), [Press Release 1](https://multimediacommunication.blogspot.com/2019/06/dash-if-awarded-excellence-in-dash.html), [Press Release 2](https://multimediacommunication.blogspot.com/2019/06/dash-if-awarded-best-phd-dissertation.html), [ice cream social event](https://multimediacommunication.blogspot.com/2019/07/dash-if-sponsored-ice-cream-social.html)
+* Excellence in DASH Award [ACM MMSys 2020](https://2020.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2020)
 
 **Past events:**
 
+* Excellence in DASH Award [ACM MMSys 2019](http://mmsys2019.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-and-Best-PhD-Dissertation-Awards-@-ACM-MMSys-2019), [Press Release 1](https://multimediacommunication.blogspot.com/2019/06/dash-if-awarded-excellence-in-dash.html), [Press Release 2](https://multimediacommunication.blogspot.com/2019/06/dash-if-awarded-best-phd-dissertation.html), [ice cream social event](https://multimediacommunication.blogspot.com/2019/07/dash-if-sponsored-ice-cream-social.html)
 * Excellence in DASH Award [ACM MMSys 2018](http://mmsys2018.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Award-ACM-MMSys-2018), [Press Release](https://multimediacommunication.blogspot.com/2018/06/dash-if-awarded-excellence-in-dash.html)
 * DASH Grand Challenge at [IEEE ICME 2018](http://www.icme2018.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/DASH-Grand-Challenge-at-IEEE-ICME-2018), [Press Release](https://multimediacommunication.blogspot.com/2018/07/dash-if-awarded-grand-challenge-on.html)
 * Excellence in DASH Award [ACM MMSys 2017](http://mmsys17.iis.sinica.edu.tw/): [Web](http://dashif.org/excellence-in-dash-award-acm-mmsys-2017/), [Press Release](https://multimediacommunication.blogspot.co.at/2017/06/dash-if-awarded-excellence-in-dash.html)

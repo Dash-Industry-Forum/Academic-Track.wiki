@@ -12,9 +12,9 @@ This award offers a financial prize for those papers which best meet the followi
 
 ## Three levels of prize are awarded:
 
-* First place – €1000
-* Second place – €500
-* Third place – €250
+* First place – $1000
+* Second place – $500
+* Third place – $250
 
 ## Terms:
 

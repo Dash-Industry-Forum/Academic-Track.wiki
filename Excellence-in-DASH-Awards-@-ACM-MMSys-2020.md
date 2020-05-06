@@ -5,7 +5,7 @@ In conjunction with [ACM MMSys 2020](https://2020.acmmmsys.org/), Online Edition
 This award offers a financial prize for those papers which best meet the following requirements:
 
 * Paper must substantially address MPEG-DASH as the presentation format
-* Paper must be selected for presentation in the main conference, special sessions, or co-located workshops at ACM MMSys 2019
+* Paper must be selected for presentation in the main conference, special sessions, or co-located workshops at ACM MMSys 2020
 * Preference is given to practical enhancements and developments that can sustain future commercial usefulness of DASH
 * DASH format used should conform to the DASH-IF Interoperability Points as defined by [http://dashif.org/guidelines/](http://dashif.org/guidelines/)
 * dash.js should be used [https://github.com/Dash-Industry-Forum/dash.js](https://github.com/Dash-Industry-Forum/dash.js)

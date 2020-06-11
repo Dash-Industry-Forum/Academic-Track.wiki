@@ -12,7 +12,7 @@ A list of DASH-IF related Academic Events is provided in our [Academic Calendar]
 
 **Special events featured by DASH-IF:**
 
-* Excellence in DASH Award [ACM MMSys 2020](https://2020.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2020)
+* Excellence in DASH Award [ACM MMSys 2020](https://2020.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2020), [Press Release](http://multimediacommunication.blogspot.com/2020/06/dash-if-awarded-excellence-in-dash.html)
 
 **Past events:**
 

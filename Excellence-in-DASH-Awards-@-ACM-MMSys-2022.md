@@ -1,4 +1,4 @@
-In conjunction with [ACM MMSys 2021](https://2021.acmmmsys.org/), 14th-17th June, 2022, Athlone, Ireland, the DASH Industry Forum is proud to announce multiple awards and host a discussion/networking session during the conference.
+In conjunction with [ACM MMSys 2022](https://2022.acmmmsys.org/), 14th-17th June, 2022, Athlone, Ireland, the DASH Industry Forum is proud to announce multiple awards and host a discussion/networking session during the conference.
 
 # DASH Industry Forum Excellence in DASH Award
 

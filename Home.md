@@ -8,8 +8,6 @@ The MPEG-DASH standard has raised a huge momentum within both industry and acade
 
 For academics who want to join the DASH-IF Academic Track please subscribe to the public email reflector dashifat@lists.aau.at via [https://lists.aau.at/mailman/listinfo/dashifat](https://lists.aau.at/mailman/listinfo/dashifat).
 
-A list of DASH-IF related Academic Events is provided in our [Academic Calendar](https://calendar.google.com/calendar/embed?src=dq7qqg4fc12ajffe4gke90aphk%40group.calendar.google.com&ctz=Europe/Vienna).
-
 **Special events featured by DASH-IF:**
 
 * Excellence in DASH Award [ACM MMSys 2023](https://2023.acmmmsys.org/): [Press Release](https://multimediacommunication.blogspot.com/2023/06/dash-if-awarded-excellence-in-dash.html)

@@ -12,10 +12,13 @@ A list of DASH-IF related Academic Events is provided in our [Academic Calendar]
 
 **Special events featured by DASH-IF:**
 
-* Excellence in DASH Award [ACM MMSys 2022](https://2022.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2022)
+* Excellence in DASH Award [ACM MMSys 2023](https://2023.acmmmsys.org/): [Press Release](https://multimediacommunication.blogspot.com/2023/06/dash-if-awarded-excellence-in-dash.html)
+* Best PhD Dissertation on Algorithms and Protocols for Adaptive Content Delivery over the Internet [ACM MMSys 2023](https://2023.acmmmsys.org/): [Press Release](https://multimediacommunication.blogspot.com/2023/06/dash-if-awarded-best-phd-dissertation.html)
+
 
 **Past events:**
 
+* Excellence in DASH Award [ACM MMSys 2022](https://2022.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2022)
 * Excellence in DASH Award [ACM MMSys 2021](https://2021.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2021)
 * Excellence in DASH Award [ACM MMSys 2020](https://2020.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2020), [Press Release](http://multimediacommunication.blogspot.com/2020/06/dash-if-awarded-excellence-in-dash.html)
 * Excellence in DASH Award [ACM MMSys 2019](http://mmsys2019.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-and-Best-PhD-Dissertation-Awards-@-ACM-MMSys-2019), [Press Release 1](https://multimediacommunication.blogspot.com/2019/06/dash-if-awarded-excellence-in-dash.html), [Press Release 2](https://multimediacommunication.blogspot.com/2019/06/dash-if-awarded-best-phd-dissertation.html), [ice cream social event](https://multimediacommunication.blogspot.com/2019/07/dash-if-sponsored-ice-cream-social.html)

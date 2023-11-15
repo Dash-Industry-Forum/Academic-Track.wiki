@@ -25,3 +25,22 @@ For academics who want to join the DASH-IF Academic Track please subscribe to th
 * Excellence in DASH Award [ACM MMSys 2017](http://mmsys17.iis.sinica.edu.tw/): [Web](http://dashif.org/excellence-in-dash-award-acm-mmsys-2017/), [Press Release](https://multimediacommunication.blogspot.co.at/2017/06/dash-if-awarded-excellence-in-dash.html)
 * [DASH-IF Grand Challenge](DASH IF Grand Challenge at IEEE ICME 2017) at [IEEE ICME 2017](http://www.icme2017.org/), [Press Release](https://multimediacommunication.blogspot.co.at/2017/07/dash-if-awarded-grand-challenge-on.html)
 * 1st Excellence in DASH Award [ACM MMSys 2016](https://mmsys2016.itec.aau.at/): [Web](http://dashif.org/excellence-in-dash-award-acm-mmsys-2016), [Press Release](https://mmsys2016.itec.aau.at/acm-multimedia-systems-2016-nossdav-movid-and-mmve/)
+
+**SIGMM Test of Time Paper Award:**
+
+Link: [http://sigmm.org/Awards/testoftime](http://sigmm.org/Awards/testoftime)
+
+_2023 Awards (Honorable Mentions: In the category of "MM Systems & Networking")_
+
+* Stefan Lederer, Christopher Mueller, and Christian Timmerer. Dynamic Adaptive Streaming over HTTP Dataset. In Proceedings of the 3rd Multimedia Systems Conference, MMSys ’12, page 89–94, New York, NY, USA, 2012. ACM.
+* Link: [https://dl.acm.org/doi/10.1145/2155555.2155570](https://dl.acm.org/doi/10.1145/2155555.2155570)
+
+_2022 Awards (Honorable Mentions: In the category of “Multimedia Systems- Networks”)_
+
+* Saamer Akhshabi, Ali Begen, and Constantine Dovrolis. An experimental evaluation of rate-adaptation algorithms in adaptive streaming over http. In Proceedings of the 2nd Annual ACM Conference on Multimedia Systems, MMSys, page 157-168, 2011.
+* Link: [https://dl.acm.org/doi/10.1145/1943552.1943574](https://dl.acm.org/doi/10.1145/1943552.1943574)
+
+2021 Awards (Winner (MM Systems & Networking))
+
+* Thomas Stockhammer, Dynamic Adaptive Streaming over HTTP - Standards and Design Principles, In Proceedings of the 2nd ACM Conference on Multimedia Systems, MMSys, pp. 133-144, 2011. 
+* Link: [https://dl.acm.org/doi/10.1145/1943552.1943572](https://dl.acm.org/doi/10.1145/1943552.1943572)

@@ -10,12 +10,12 @@ For academics who want to join the DASH-IF Academic Track please subscribe to th
 
 **Special events featured by DASH-IF:**
 
-* Excellence in DASH Award [ACM MMSys 2023](https://2023.acmmmsys.org/): [Press Release](https://multimediacommunication.blogspot.com/2023/06/dash-if-awarded-excellence-in-dash.html)
-* Best PhD Dissertation on Algorithms and Protocols for Adaptive Content Delivery over the Internet [ACM MMSys 2023](https://2023.acmmmsys.org/): [Press Release](https://multimediacommunication.blogspot.com/2023/06/dash-if-awarded-best-phd-dissertation.html)
-
+* Excellence in DASH Award [ACM MMSys 2024](https://2024.acmmmsys.org/)
 
 **Past events:**
 
+* Excellence in DASH Award [ACM MMSys 2023](https://2023.acmmmsys.org/): [Press Release](https://multimediacommunication.blogspot.com/2023/06/dash-if-awarded-excellence-in-dash.html)
+* Best PhD Dissertation on Algorithms and Protocols for Adaptive Content Delivery over the Internet [ACM MMSys 2023](https://2023.acmmmsys.org/): [Press Release](https://multimediacommunication.blogspot.com/2023/06/dash-if-awarded-best-phd-dissertation.html)
 * Excellence in DASH Award [ACM MMSys 2022](https://2022.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2022) (1st: Nagare Media Ingest: A Server for Live CMAF Ingest Workflows - Matthias Neugebauer; 2nd: Does TCP New Congestion Window Validation Improve HTTP Adaptive Streaming Performance? - Mihail Yanev, Colin Perkins, Stephen McQuistin; 3rd: C2: Consumption Context Cognizant ABR Streaming for Improved QoE and Resource Usage Tradeoffs - Cheonjin Park, Chinmaey Shende, Subhabrata Sen, Bing Wang; 3rd: GreenABR: Energy-Aware Adaptive Bitrate Streaming with Deep Reinforcement Learning - Bekir Turkkan, Ting Dai, Adithya Raman, Tevfik Kosar, Changyou Chen, Muhammed Fatih Bulut, Jaroslaw Zola, Daby Sow)
 * Excellence in DASH Award [ACM MMSys 2021](https://2021.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2021): DASH-IF Best PhD Dissertation Award (Kevin Spiteri); DASH-IF Excellence in DASH Awards (1st: Content-Aware Playback Speed Control for Low-Latency Live Streaming of Sports; 2nd: Playing Chunk-Transferred DASH Segments at Low Latency with QLive; 2nd: Common Media Client Data (CMCD): Initial Findings)
 * Excellence in DASH Award [ACM MMSys 2020](https://2020.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2020), [Press Release](http://multimediacommunication.blogspot.com/2020/06/dash-if-awarded-excellence-in-dash.html)

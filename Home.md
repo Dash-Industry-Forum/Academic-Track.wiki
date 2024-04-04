@@ -10,7 +10,7 @@ For academics who want to join the DASH-IF Academic Track please subscribe to th
 
 **Special events featured by DASH-IF:**
 
-* Excellence in DASH Award [ACM MMSys 2024](https://2024.acmmmsys.org/)
+* Excellence in DASH Award [ACM MMSys 2024](https://2024.acmmmsys.org/): [Web](https://github.com/Dash-Industry-Forum/Academic-Track/wiki/Excellence-in-DASH-Awards-@-ACM-MMSys-2024)
 
 **Past events:**
 
